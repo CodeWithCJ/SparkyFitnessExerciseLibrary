@@ -10,3 +10,6 @@ exercises/**/_temp_*
 node_modules/
 .DS_Store
 *.log
+
+# Private local notes/comparisons
+private/
